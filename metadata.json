@@ -1,0 +1,6 @@
+{
+  "name": "Secure Auth & Attack Prevention System",
+  "description": "Secure login system featuring salted password hashing, rate limiting, brute-force protection, account lockout, audit logs, and interactive attack simulation sandbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
